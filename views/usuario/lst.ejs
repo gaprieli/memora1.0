@@ -1,0 +1,28 @@
+<%-include('../cabecalho.ejs')%>
+    <h1>Usuario</h1>
+    <div>
+        <form action="
+        " method="post">
+        <input type="text" name="filtro"
+         id="" placeholder="digite o nome">
+         <button type="submit">Pesquisar</button>
+    </form>
+    </div>
+    <a href="/usuario/add">Adiiconar usuário</a>
+    <table>
+        <tr>
+            <td>Nome</td>
+            <td>Matrícula</td>
+            <td>Ações</td>
+        </tr>
+      
+        <%for (const {id, nome, matricula} of Usuarios) {%>
+        <tr>
+            <td><%=nome%></td>
+            <td><%=matricula%></td>
+            <td><a href="/usuario/edt/<%=id%>">Editar</a>
+            <a href="/usuario/del/<%=id%>">Excluir</a></td>
+        </tr>
+        <%}%>
+    </table>
+ <%-include('../rodape.ejs')%>

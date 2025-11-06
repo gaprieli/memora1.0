@@ -1,0 +1,43 @@
+<%-include('../cabecalho.ejs')%>
+<h1>Editar Lugar</h1>
+<div>
+<a href="/lugar/lst">Listar</a>
+</div>
+
+<div>
+    <form  method="post">
+       
+        <input type="hidden" name="id" 
+        value="<%=Lugar.id%>"><br>
+        <label>Nome:</label>
+        <input type="text" name="nome"
+        value="<%=Lugar.nome%>"><br>
+
+        <label>Ano:</label>
+        <input type="numbert" name="ano"
+        value="<%=Lugar.ano%>"><br>
+
+        <label>Lembranca:</label>
+        <input type="text" name="lembranca"
+        value="<%=Lugar.lembranca%>"><br>
+
+        <label>Desenvolvedor:</label>
+        <input type="text" name="desenvolvedor"
+        value="<%=Lugar.desenvolvedor%>"><br>
+
+        <label>Classificacao</label>
+        <select name="classificacao" id="classificacao">
+            <option value="<%=Lugar.classificacao%>"></option>
+
+        <label>Plataforma</label>
+        <select name="plataforma" id="plataforma">
+            <option value="<%=Lugar.plataforma%>"></option>
+
+        <label>Preço</label>
+        <input type="number" name="preco"
+        value="<%=Lugar.preco%>"><br>
+
+        <button type="submit">Cadastrar</button>
+        
+    </form>
+</label>

@@ -1,0 +1,31 @@
+<%-include('../cabecalho.ejs')%>
+    <h1>Lugar</h1>
+    <a href="/lugar/add">Adicionar lugar</a>
+    <table>
+        <tr>
+            <td>Nome</td>
+            <td>Ano</td>
+            <td>Lembranca</td>
+            <td>Desenvolvedor</td>
+            <td>Classificação</td>
+            <td>Plataforma</td>
+            <td>Preço</td>
+            <td>Ações</td>
+        </tr>
+        <%for (const {id, nome, ano, lembranca, desenvolvedor, classificacao, plataforma, preco} of Lugares) {%>
+        <tr>
+            <td><%=nome%></td>
+            <td><%=ano%></td>
+            <td><%=lembranca%></td>
+            <td><%=desenvolvedor%></td>
+            <td><%=classificacao%></td>
+            <td><%=plataforma%></td>
+            <td><%=preco%></td> <!-- Formatação adicionada -->
+            <td>
+                <a href="/lugar/edt/<%=id%>">Editar</a> <!-- Rota corrigida -->
+                <a href="/lugar/del/<%=id%>">Excluir</a> <!-- Rota corrigida -->
+            </td>
+        </tr>
+        <%}%>
+    </table>
+<%-include('../rodape.ejs')%>
